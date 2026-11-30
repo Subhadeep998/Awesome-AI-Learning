@@ -1,6 +1,6 @@
 # ⚡ Latest in AI
 
-> Auto-generated on **23 November 2026** · refreshed every Monday.
+> Auto-generated on **30 November 2026** · refreshed every Monday.
 > Preprints are not peer-reviewed and stars are not quality — use your judgement.
 
 [← Back to Awesome AI Learning](README.md)
@@ -11,18 +11,52 @@
 
 | ▲ | Paper |
 |--:|:--|
-| 78 | [cmHC: Balancing Stream Mixing in Hyper-Connections via Geometric Contraction](https://huggingface.co/papers/2611.27193) |
-| 57 | [Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation](https://huggingface.co/papers/2611.26444) |
-| 54 | [WeVisForensics: Self-Evolving Agent for Omni AI-Generated Video Detection](https://huggingface.co/papers/2611.21373) |
-| 49 | [WeMM-Video: Pushing the Frontiers of Open-Source Omni-Modal Video Understanding](https://huggingface.co/papers/2611.26409) |
-| 48 | [Non-penetrating World Models](https://huggingface.co/papers/2611.27963) |
-| 42 | [Posterior Matching Distillation](https://huggingface.co/papers/2611.26629) |
-| 39 | [Coda-DaVinci: Reimagining Video Generation with Code2Video](https://huggingface.co/papers/2611.26595) |
-| 36 | [Probing the "Conscious" Mind: Selective Access and Global Workspace in Vision-Language Models](https://huggingface.co/papers/2611.26590) |
-| 35 | [Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth](https://huggingface.co/papers/2611.26603) |
-| 34 | [The Mask Is Not the Object: Volumetric Supervision for 3D Gaussian Segmentation](https://huggingface.co/papers/2611.21383) |
-| 33 | [Clover-35B-A3B-Preview Technical Report](https://huggingface.co/papers/2611.24636) |
-| 26 | [EgoCaptioner: Towards Comprehensive and Fine-Grained Egocentric Video Captioning](https://huggingface.co/papers/2611.26380) |
+| 144 | [Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability](https://huggingface.co/papers/2611.34051) |
+| 121 | [OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms](https://huggingface.co/papers/2611.34232) |
+| 100 | [EponaX: Recipes for Training and Deploying World-Action Models in the Real World](https://huggingface.co/papers/2611.35081) |
+| 79 | [BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization](https://huggingface.co/papers/2611.24578) |
+| 73 | [Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models](https://huggingface.co/papers/2611.34813) |
+| 60 | [What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models](https://huggingface.co/papers/2611.31619) |
+| 56 | [LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction](https://huggingface.co/papers/2611.36088) |
+| 48 | [MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?](https://huggingface.co/papers/2611.32172) |
+| 43 | [LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model](https://huggingface.co/papers/2611.37375) |
+| 37 | [Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning](https://huggingface.co/papers/2611.34703) |
+| 37 | [ProxyGenBench: Benchmarking Proxy-Guided Video Generation](https://huggingface.co/papers/2611.34457) |
+| 35 | [Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts](https://huggingface.co/papers/2611.28732) |
+
+## 🧠 Newest in AI & machine learning
+
+<sub>Latest arXiv submissions in cs.AI and cs.LG.</sub>
+
+| Date | Paper | Category |
+|:--|:--|:--|
+| 2026-11-27 | [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](https://arxiv.org/abs/2611.37957v1) | `cs.AI` |
+| 2026-11-27 | [Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments](https://arxiv.org/abs/2611.37955v1) | `cs.AI` |
+| 2026-11-27 | [Local Matters: Calibration Requirements in Online Conformal Forecasting](https://arxiv.org/abs/2611.37953v1) | `stat.ML` |
+| 2026-11-27 | [Native Position Reindexing for Sparse Attention](https://arxiv.org/abs/2611.37952v1) | `cs.AI` |
+| 2026-11-27 | [CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation](https://arxiv.org/abs/2611.37948v1) | `cs.RO` |
+| 2026-11-27 | [Agnostic Online Learning with Reliable Abstention](https://arxiv.org/abs/2611.37947v1) | `stat.ML` |
+| 2026-11-27 | [PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090](https://arxiv.org/abs/2611.37942v1) | `cs.LG` |
+| 2026-11-27 | [COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields](https://arxiv.org/abs/2611.37941v1) | `cs.RO` |
+| 2026-11-27 | [What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?](https://arxiv.org/abs/2611.37938v1) | `cs.LG` |
+| 2026-11-27 | [Bench the Weights: Can AI Agents Debug Neural Networks?](https://arxiv.org/abs/2611.37936v1) | `cs.LG` |
+
+## 💬 Newest in language models & NLP
+
+<sub>Latest arXiv submissions in cs.CL.</sub>
+
+| Date | Paper | Category |
+|:--|:--|:--|
+| 2026-11-27 | [MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses](https://arxiv.org/abs/2611.37957v1) | `cs.AI` |
+| 2026-11-27 | [Native Position Reindexing for Sparse Attention](https://arxiv.org/abs/2611.37952v1) | `cs.AI` |
+| 2026-11-27 | [PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090](https://arxiv.org/abs/2611.37942v1) | `cs.LG` |
+| 2026-11-27 | [Bench the Weights: Can AI Agents Debug Neural Networks?](https://arxiv.org/abs/2611.37936v1) | `cs.LG` |
+| 2026-11-27 | [Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks](https://arxiv.org/abs/2611.37917v1) | `cs.CL` |
+| 2026-11-27 | [Puns Lost in Translation: A Location-Based Measure and Benchmark for English-French Pun Translation](https://arxiv.org/abs/2611.37881v1) | `cs.CL` |
+| 2026-11-27 | [A Single Pass Captures the Gain of Document Assessment in Retrieval-Augmented Generation](https://arxiv.org/abs/2611.37839v1) | `cs.CL` |
+| 2026-11-27 | [GeoGroup: Scalable Geometry-Preserving Dictionary Sharing for LLM Compression](https://arxiv.org/abs/2611.37838v1) | `cs.CL` |
+| 2026-11-27 | [Explanation-Guided Distillation for Human-Aligned LLM-Judges](https://arxiv.org/abs/2611.37828v1) | `cs.AI` |
+| 2026-11-27 | [Rectifying Latent Dynamics inside Looped Transformers](https://arxiv.org/abs/2611.37814v1) | `cs.CL` |
 
 ## 🤖 Newest on AI agents
 
@@ -30,16 +64,33 @@
 
 | Date | Paper | Category |
 |:--|:--|:--|
-| 2026-11-20 | [TEA-Bench-BR: Can Coding Agents Turn a Branching Clinical Specification into Correct Code?](https://arxiv.org/abs/2611.27895v1) | `cs.SE` |
-| 2026-11-20 | [LesionAgent: Training-Free Agentic Tumor Tracking and Response Assessment in Longitudinal CT](https://arxiv.org/abs/2611.27876v1) | `cs.CV` |
-| 2026-11-20 | [SLICR: Strategy Logic-Guided Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2611.27865v1) | `cs.AI` |
-| 2026-11-20 | [Who Grades the Agent? Privilege Separation for Coding-Agent Benchmarks](https://arxiv.org/abs/2611.27860v1) | `cs.CR` |
-| 2026-11-20 | [Beyond Self-Critique: Epistemic Convergence Control for Multi-Agent Research Verification](https://arxiv.org/abs/2611.27839v1) | `cs.AI` |
-| 2026-11-20 | [Search-RSI: Expanding Search Worlds Along Multimodal Agents' Capability Frontier](https://arxiv.org/abs/2611.27780v1) | `cs.CV` |
-| 2026-11-20 | [AutoOntologyBench: A Task-Grounded Benchmark for Agentic Knowledge Engineering](https://arxiv.org/abs/2611.27734v1) | `cs.CL` |
-| 2026-11-20 | [MetaRigor: From Agentic Automation to Verifiable End-to-End Meta-Analysis Through Scientific Decision Boundaries](https://arxiv.org/abs/2611.27713v1) | `cs.AI` |
-| 2026-11-20 | [Learning Inside Types: Epistemic Typestates for Safe Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2611.27631v1) | `cs.AI` |
-| 2026-11-20 | [Potential emergence in LLM agents: a statistical physics perspective](https://arxiv.org/abs/2611.27618v1) | `cs.LG` |
+| 2026-11-27 | [COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields](https://arxiv.org/abs/2611.37941v1) | `cs.RO` |
+| 2026-11-27 | [Bench the Weights: Can AI Agents Debug Neural Networks?](https://arxiv.org/abs/2611.37936v1) | `cs.LG` |
+| 2026-11-27 | [A Proactive Longitudinal Clinical Agent for ICU Monitoring](https://arxiv.org/abs/2611.37906v1) | `cs.AI` |
+| 2026-11-27 | [ADEPT: Expert-Guided Policy Learning for Visual Game Agents via Action-Focused Step-Level Supervision](https://arxiv.org/abs/2611.37849v1) | `cs.AI` |
+| 2026-11-27 | [What an RL agent relearns, retains and overlooks when its world is patched](https://arxiv.org/abs/2611.37737v1) | `cs.LG` |
+| 2026-11-27 | [CoT-Factory: Synthesizing the Missing Reasoning in Agent Trajectories](https://arxiv.org/abs/2611.37703v1) | `cs.AI` |
+| 2026-11-27 | [ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory](https://arxiv.org/abs/2611.37679v1) | `cs.AR` |
+| 2026-11-27 | [SkillACE: Fine-Grained Agent Skill Evolution via an Adaptive Error Taxonomy](https://arxiv.org/abs/2611.37670v1) | `cs.CL` |
+| 2026-11-27 | [Know Your Role, Take Your Turn: Socially Grounded Multi-Party Dialogue Agents](https://arxiv.org/abs/2611.37659v1) | `cs.CL` |
+| 2026-11-27 | [ProCAP: Decomposing Credit Assignment for Long-Horizon Agentic Reinforcement Learning](https://arxiv.org/abs/2611.37624v1) | `cs.AI` |
+
+## 🧬 AI × biology & medicine
+
+<sub>Where machine learning meets the life sciences.</sub>
+
+| Date | Paper | Category |
+|:--|:--|:--|
+| 2026-11-26 | [The Label Is Not the Disease: Recognition Delay in Diagnosis Codes and Its Cost to EHR Case Finding](https://arxiv.org/abs/2611.36648v1) | `cs.LG` |
+| 2026-11-25 | [Diagnosing source-nested label confounding in pooled biological data](https://arxiv.org/abs/2611.35330v1) | `q-bio.QM` |
+| 2026-11-25 | [Minimal Absent Words Ten Years Later: Old Computers, New Algorithms, and a Frontier Large Language Model](https://arxiv.org/abs/2611.35294v1) | `q-bio.GN` |
+| 2026-11-25 | [Generative reasoning emulating expert curation moves protein functional annotation beyond pattern matching at scale](https://arxiv.org/abs/2611.35048v1) | `q-bio.QM` |
+| 2026-11-25 | [Did the Model Forecast It, or Already Know It? Evaluating Large Language Models for Novel Drug-Target Prioritisation with a Temporal Knowledge-Graph Oracle](https://arxiv.org/abs/2611.34247v1) | `cs.AI` |
+| 2026-11-24 | [Cell and nuclear shapes predict confined motility](https://arxiv.org/abs/2611.32990v1) | `q-bio.QM` |
+| 2026-11-24 | [Beyond Hard Tokens: Predictive Memory for Multimodal Protein Generation](https://arxiv.org/abs/2611.32347v1) | `cs.LG` |
+| 2026-11-24 | [Benchmarking Protein Structure Tokenizers as Generation Targets for Language Models](https://arxiv.org/abs/2611.32168v1) | `q-bio.QM` |
+| 2026-11-23 | [How Far Can Linear Go? BiPert, a Unified Framework for Single-Cell Perturbation Modelling](https://arxiv.org/abs/2611.31227v1) | `cs.LG` |
+| 2026-11-23 | [PathGround: Auditing Existence, Gene Support, and Overclaim in LLM Pathway Interpretation](https://arxiv.org/abs/2611.35015v1) | `q-bio.GN` |
 
 ## 🛠️ Rising open-source AI repos
 
@@ -47,18 +98,18 @@
 
 | ★ | Repository | What it is |
 |--:|:--|:--|
-| 30,559 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 |
-| 9,725 | [wangzan101/Mika](https://github.com/wangzan101/Mika) | An on-device AI agent for Android that operates apps and the web to get things done for you. |
-| 8,439 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | Rewrite your whole app in Rust, one piece at a time, checked against the original's recorded behavior at every step. CLIs, HTTP servers and  |
-| 6,996 | [mdiri-ai/SoduWork](https://github.com/mdiri-ai/SoduWork) | The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. |
-| 6,631 | [vercel-labs/ui](https://github.com/vercel-labs/ui) | A library of behaviors for agents to build the next generation of user interfaces. |
-| 6,451 | [qybaihe/bla](https://github.com/qybaihe/bla) | 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Bin |
-| 6,358 | [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) | 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。 |
-| 4,981 | [modelflare-ai/AnyModelBot](https://github.com/modelflare-ai/AnyModelBot) | 🤖 Open-source, local-first alternative to Grok Bot, OpenAI dots and Claude Duet. Your own AI bots on any model: GPT, Claude, Gemini, Grok, D |
-| 4,940 | [expo/exact](https://github.com/expo/exact) | Write an app once. It runs natively on the web, macOS, iOS, and Linux, and an AI agent can build it, run it, see it, and test it on every on |
-| 3,018 | [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) | Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Gran |
-| 2,760 | [bookwjitchieni1986/blender-ai-mcp-addon](https://github.com/bookwjitchieni1986/blender-ai-mcp-addon) | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, Op |
-| 2,706 | [DIYgod/pinky](https://github.com/DIYgod/pinky) | Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the pho |
+| 11,860 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, J |
+| 6,898 | [KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) | 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。 |
+| 5,992 | [XinaTian/MROffice](https://github.com/XinaTian/MROffice) | MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code |
+| 5,377 | [expo/exact](https://github.com/expo/exact) | Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms. |
+| 5,045 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the |
+| 3,987 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ vir |
+| 3,976 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x |
+| 3,929 | [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) | Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Gran |
+| 2,990 | [sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) | Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantiz |
+| 2,916 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. |
+| 2,908 | [DIYgod/pinky](https://github.com/DIYgod/pinky) | Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the pho |
+| 2,904 | [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) | 20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that |
 
 ---
-<sub>Sources: Hugging Face Papers · arXiv API · GitHub Search API · generated 2026-11-23 12:30 UTC</sub>
+<sub>Sources: Hugging Face Papers · arXiv API · GitHub Search API · generated 2026-11-30 13:29 UTC</sub>
